@@ -1,0 +1,46 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Build / cache
+__pycache__/
+*.py[cod]
+*.class
+*.o
+*.so
+node_modules/
+.venv/
+venv/
+build/
+dist/
+.gradle/
+
+# FPGA / IDE artifacts
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/
+*.qws
+*.asv
+~$*
+
+# Large model weights & archives
+*.rar
+*.zip
+*.7z
+*.pth
+*.pt
+*.keras
+*.h5
+*.onnx
+*.mp4
+*.m4a
+*.wav
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
